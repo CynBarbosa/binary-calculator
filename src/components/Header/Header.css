@@ -1,0 +1,31 @@
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  color: #00a8ff;
+  font-size: 2.4rem;
+  animation: glow 3s infinite alternate;
+}
+
+.header p {
+  margin-top: 10px;
+  color: #b5b5b5;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #00a8ff;
+  }
+
+  to {
+    text-shadow: 0 0 18px #38bdf8;
+  }
+}
+
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 1.8rem;
+  }
+}
