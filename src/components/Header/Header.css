@@ -9,9 +9,17 @@
   animation: glow 3s infinite alternate;
 }
 
-.header p {
-  margin-top: 10px;
-  color: #b5b5b5;
+.converter-info {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #8ea9ff;
+  text-align: center;
+  opacity: 0.9;
+}
+
+.converter-info span {
+  color: #4ea1ff;
+  font-weight: 600;
 }
 
 @keyframes glow {

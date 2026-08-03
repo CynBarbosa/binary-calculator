@@ -4,7 +4,10 @@ function Header() {
   return (
     <header className="header">
       <h1>Binary Calculator</h1>
-      <p>Convierte texto o números a código binario</p>
+      <p className="converter-info">
+        ⓘ Convierte <span>números enteros</span> a binario matemático o
+        <span> texto</span> a binario ASCII.
+      </p>
     </header>
   );
 }
