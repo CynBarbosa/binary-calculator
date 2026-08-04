@@ -2,12 +2,12 @@ import "./InputBox.css";
 
 function InputBox({ value, onChange, placeholder }) {
   return (
-    <input
+    <textarea
       type="text"
       value={value}
       onChange={(e) => onChange(e.target.value)}
       placeholder={placeholder}
-    />
+    ></textarea>
   );
 }
 
