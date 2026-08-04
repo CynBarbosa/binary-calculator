@@ -1,30 +1,37 @@
-export function convertToBinary(input) {
-  const value = input.trim();
+// src/utils/binaryConverter.js
 
-  if (!value) {
-    return "";
-  }
+import { textToBinary } from "./textToBinary";
+import { binaryToText } from "./binaryToText";
 
-  // Si contiene únicamente un número entero (positivo o negativo)
-  const integerListRegex = /^-?\d+(\s+-?\d+)*$/;
-  if (integerListRegex.test(value)) {
-    return value
-      .trim()
-      .split(/\s+/)
-      .map((num) => {
-        const number = Number(num);
+export { textToBinary, binaryToText };
 
-        return number >= 0
-          ? number.toString(2)
-          : "-" + Math.abs(number).toString(2);
-      })
-      .join(" ");
-  }
+// export function convertToBinary(input) {
+//   const value = input.trim();
 
-  // Si contiene letras, espacios, símbolos o mezcla de letras y números,
-  // convertir cada carácter a binario ASCII.
-  return value
-    .split("")
-    .map((char) => char.charCodeAt(0).toString(2).padStart(8, "0"))
-    .join(" ");
-}
+//   if (!value) {
+//     return "";
+//   }
+
+//   // Si contiene únicamente un número entero (positivo o negativo)
+//   const integerListRegex = /^-?\d+(\s+-?\d+)*$/;
+//   if (integerListRegex.test(value)) {
+//     return value
+//       .trim()
+//       .split(/\s+/)
+//       .map((num) => {
+//         const number = Number(num);
+
+//         return number >= 0
+//           ? number.toString(2)
+//           : "-" + Math.abs(number).toString(2);
+//       })
+//       .join(" ");
+//   }
+
+//   // Si contiene letras, espacios, símbolos o mezcla de letras y números,
+//   // convertir cada carácter a binario ASCII.
+//   return value
+//     .split("")
+//     .map((char) => char.charCodeAt(0).toString(2).padStart(8, "0"))
+//     .join(" ");
+// }

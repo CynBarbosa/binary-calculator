@@ -1,0 +1,33 @@
+.mode-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.mode-toggle h3 {
+  color: #4ea1ff;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.toggle-btn {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #1677ff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.toggle-btn:hover {
+  transform: translateY(-2px);
+  background: #0d63db;
+}
+
+.toggle-btn:active {
+  transform: scale(0.98);
+}

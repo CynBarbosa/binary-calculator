@@ -1,12 +1,13 @@
 import "./InputBox.css";
 
-function InputBox({ text, setText }) {
+function InputBox({ value, onChange, placeholder }) {
   return (
-    <textarea
-      value={text}
-      onChange={(e) => setText(e.target.value)}
-      placeholder="Escribe aquí..."
-    ></textarea>
+    <input
+      type="text"
+      value={value}
+      onChange={(e) => onChange(e.target.value)}
+      placeholder={placeholder}
+    />
   );
 }
 
